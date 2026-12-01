@@ -1,5 +1,9 @@
 # EXP-4-Interfacing-Analog-Output-With-Development-Board-And-Servo-Motor
 
+# NAME: MURUGA.S
+
+# REG NO: 212225040265
+
 ## Aim:
 
 To interface a servo motor with an Arduino Uno development board and control its angular position using analog output signals.
