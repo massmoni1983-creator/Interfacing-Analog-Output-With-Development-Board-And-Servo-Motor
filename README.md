@@ -1,4 +1,4 @@
-# Interfacing-Analog-Output-With-Development-Board-And-Servo-Motor
+# EXP-4-Interfacing-Analog-Output-With-Development-Board-And-Servo-Motor
 
 ## Aim:
 
